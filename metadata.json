@@ -1,0 +1,6 @@
+{
+  "name": "School Website CMS & Template",
+  "description": "Manage and preview responsive school websites using Google Sheets as a backend, Google Drive for school assets, and Gemini AI for content generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
